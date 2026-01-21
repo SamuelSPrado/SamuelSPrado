@@ -98,7 +98,7 @@ Atuo como Analista de Dados e Integrações, com foco em automação de processo
     style="padding-right: 10px;"
     src="https://github-readme-stats.vercel.app/api?username=SamuelSPrado&show_icons=true&theme=tokyonight&include_all_ccommits=true&locale=pt-br"/>
 
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelSPrado&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=10)
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelSPrado&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8)
 </p>
 
 <br/>
